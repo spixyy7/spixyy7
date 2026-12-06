@@ -1,21 +1,24 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/sheet-dark.svg"><img alt="spixy, from Serbia, student at South China University of Technology (华南理工大学, SCUT), Guangzhou. I build small desktop and Android tools, mostly in Rust, TypeScript and Kotlin." src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/sheet-light.svg" width="100%"></picture>
+### spixy
 
-<a href="https://x.com/spaleon_x"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/x-dark.svg"><img alt="@spaleon_x on X" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/x-light.svg" width="29%"></picture></a>
+From Serbia, studying at South China University of Technology (SCUT) in Guangzhou.
+I build small desktop and Android tools, mostly in Rust, TypeScript and Kotlin.
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/h-spale-dark.svg"><img alt="Spale apps" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/h-spale-light.svg" width="100%"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-spalevoice-dark.svg"><img alt="SpaleVoice: hold a key and talk; it types into whatever window you're in" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-spalevoice-light.svg" width="100%"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-spalestudio-dark.svg"><img alt="SpaleStudio: coding agents side by side in one window" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-spalestudio-light.svg" width="100%"></picture><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-spalehub-dark.svg"><img alt="SpaleHub: account, licences and updates for the Spale apps" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-spalehub-light.svg" width="100%"></picture>
-</p>
+&nbsp;
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/h-other-dark.svg"><img alt="Other projects" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/h-other-light.svg" width="100%"></picture><br>
-<a href="https://github.com/spixyy7/bd-ghostusers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-ghostusers-dark.svg"><img alt="GhostUsers: hide chosen people on Discord, on your side only" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-ghostusers-light.svg" width="100%"></picture></a><br>
-<a href="https://github.com/spixyy7/uu-remote-linux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-uu-remote-dark.svg"><img alt="uu-remote-linux: unofficial Linux host for NetEase UU Remote" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-uu-remote-light.svg" width="100%"></picture></a><br>
-<a href="https://github.com/spixyy7/instagram-inbox-only"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-ig-inbox-dark.svg"><img alt="instagram-inbox-only: keeps Instagram to direct messages" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-ig-inbox-light.svg" width="100%"></picture></a><br>
-<a href="https://github.com/spixyy7/text-fitter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-text-fitter-dark.svg"><img alt="text-fitter: fit text into a character limit" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-text-fitter-light.svg" width="100%"></picture></a><br>
-<a href="https://github.com/spixyy7/riot-lol-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-lol-stats-dark.svg"><img alt="riot-lol-stats: games and hours played per League of Legends mode" src="https://raw.githubusercontent.com/spixyy7/spixyy7/main/assets/v4/p-lol-stats-light.svg" width="100%"></picture></a><br>
-</p>
+**Spale apps**
 
-<sub>GhostUsers for <a href="https://github.com/spixyy7/bd-ghostusers">BetterDiscord</a>, <a href="https://github.com/spixyy7/ghostusers-aliucord">Aliucord</a> and <a href="https://github.com/spixyy7/ghostusers-revenge">Revenge</a>.</sub>
+- **SpaleVoice** · Hold a key and talk; it types into whatever window you're in. Serbian, English and Mandarin.
+- **SpaleStudio** · Coding agents side by side, with terminals, routines and an Android emulator in one window.
+- **SpaleHub** · Account, licences and updates for the Spale apps.
+
+**Other projects**
+
+- [**GhostUsers**](https://github.com/spixyy7/bd-ghostusers) · Hide chosen people on Discord, on your side only. For [BetterDiscord](https://github.com/spixyy7/bd-ghostusers), [Aliucord](https://github.com/spixyy7/ghostusers-aliucord) and [Revenge](https://github.com/spixyy7/ghostusers-revenge).
+- [**uu-remote-linux**](https://github.com/spixyy7/uu-remote-linux) · Unofficial Linux host for NetEase UU Remote, written in Rust.
+- [**instagram-inbox-only**](https://github.com/spixyy7/instagram-inbox-only) · Chrome and Edge extension that keeps Instagram to direct messages.
+- [**text-fitter**](https://github.com/spixyy7/text-fitter) · Fit text into a character limit by splitting, compressing or trimming it. Works offline.
+- [**riot-lol-stats**](https://github.com/spixyy7/riot-lol-stats) · Games and hours played per League of Legends mode, from the official Riot API.
+
+&nbsp;
+
+[X / @spaleon_x](https://x.com/spaleon_x)
