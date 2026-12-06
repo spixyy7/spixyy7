@@ -1,7 +1,7 @@
 ### spixy
 
 From Serbia, studying at South China University of Technology (SCUT) in Guangzhou.
-I build small desktop and Android tools, mostly in Rust, TypeScript and Kotlin.
+I build small desktop and Android tools, mostly in Rust, TypeScript and Kotlin.<br>
 [X / @spaleon_x](https://x.com/spaleon_x)
 
 **Spale apps**
