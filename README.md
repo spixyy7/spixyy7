@@ -2,8 +2,7 @@
 
 From Serbia, studying at South China University of Technology (SCUT) in Guangzhou.
 I build small desktop and Android tools, mostly in Rust, TypeScript and Kotlin.
-
-&nbsp;
+[X / @spaleon_x](https://x.com/spaleon_x)
 
 **Spale apps**
 
@@ -18,7 +17,3 @@ I build small desktop and Android tools, mostly in Rust, TypeScript and Kotlin.
 - [**instagram-inbox-only**](https://github.com/spixyy7/instagram-inbox-only) · Chrome and Edge extension that keeps Instagram to direct messages.
 - [**text-fitter**](https://github.com/spixyy7/text-fitter) · Fit text into a character limit by splitting, compressing or trimming it. Works offline.
 - [**riot-lol-stats**](https://github.com/spixyy7/riot-lol-stats) · Games and hours played per League of Legends mode, from the official Riot API.
-
-&nbsp;
-
-[X / @spaleon_x](https://x.com/spaleon_x)
